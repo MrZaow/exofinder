@@ -1,0 +1,8 @@
+{
+  "tic": 397362481,
+  "period_days": 27.919078,
+  "t0_btjd": 3039.82799,
+  "duration_hours": 1.0,
+  "model": "antigravity-gemini",
+  "notes": "SPOC 120s multi-sector search (5 sectors, TOI-6276) after masking known signals, flare clipping, harmonic spot pre-whitening, and SG detrending."
+}
