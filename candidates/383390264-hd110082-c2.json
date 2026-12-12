@@ -1,0 +1,8 @@
+{
+  "tic": 383390264,
+  "period_days": 18.99125,
+  "t0_btjd": 1628.39013,
+  "duration_hours": 1.3,
+  "model": "antigravity-gemini",
+  "notes": "SPOC 120s multi-sector search (8 sectors, HD 110082) after masking known planet HD 110082 b, flare clipping, and per-segment harmonic spot pre-whitening + 0.35d SG detrending."
+}
